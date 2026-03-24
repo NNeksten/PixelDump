@@ -93,7 +93,6 @@ namespace MyProject
                 System.Console.WriteLine(allPix[i]);
             }
 
-            //! тут мы уже в allPix записали все пиксели
             File.WriteAllLines("pixels.txt", allPix.Select(c => c.ToString()));
         }
 
