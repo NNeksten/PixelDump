@@ -92,9 +92,8 @@ namespace MyProject
                 for(int i = 0; i < allPix.Count; i++)
                 System.Console.WriteLine(allPix[i]);
             }
-
+            allPix.Reverse();
             File.WriteAllLines("pixels.txt", allPix.Select(c => c.ToString()));
         }
-
     }
 }
