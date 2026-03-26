@@ -15,14 +15,11 @@ namespace MyProject
         
         static void Main() 
         {
-            string mellstroy = "/home/nekit/Загрузки/меллстрой.bmp";
             string? imagePath = System.Console.ReadLine();
             if(imagePath == null)
             {
                 System.Console.WriteLine("неправильный путь");
             }
-            else if(imagePath == "1"){}
-            imagePath = mellstroy;
 
             obrabotchik(imagePath);
         }
