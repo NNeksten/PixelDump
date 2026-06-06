@@ -46,7 +46,10 @@ namespace MyProject
             {
                 weightKratno4 = true;
             }
-            
+            while(false)
+            {
+                
+            }
 
             List<Color> allPix = new List<Color>();
             if(dump[28] == 24 && dump[29] == 0) //* если формат bmp файла тру колор и 1 пиксель записывается в 3 бйта
